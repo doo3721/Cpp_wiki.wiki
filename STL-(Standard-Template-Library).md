@@ -12,3 +12,8 @@
   * 함수자 (Functor)
   * 컨테이너 어댑터 (Container Adaptor)
   * 할당자 (Allocator)
+
+---
+
+출처
+* <https://blockdmask.tistory.com/67?category=249379> [개발자 지망생]

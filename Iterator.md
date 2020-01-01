@@ -1,7 +1,7 @@
 # 반복자 (Iterator)
 ---
 
-* Container에 저장된 ++Element를 순회++할 수 있게 도와주는 객체
+* Container에 저장된 <u>Element를 순회</u>할 수 있게 도와주는 객체
 * STL의 방식대로 자료구조를 액세스 할 수 있다
 * Pointer와 유사
 

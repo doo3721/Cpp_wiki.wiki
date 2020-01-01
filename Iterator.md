@@ -27,9 +27,11 @@
   * 재할당 가능
 * <u>양방향 반복자 (Bidirectional Iterator)</u>
   * 읽기/쓰기 모두 가능, 순/역 방향 이동
+  * 모든 Container는 <u>양방향 반복자를 기반으로 한다</u>
 * <u>임의 접근 반복자 (Random Access Iterator)</u>
   * 읽기/쓰기 모두 가능, 임의 접근
   * 양방향, +,-,+=,-=,[] 연산 가능
+  * 배열 기반 Container인 <u>vector와 deque</u>는 임의 접근 반복자를 제공한다
 
 ---
 

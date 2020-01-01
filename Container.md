@@ -6,17 +6,17 @@
 
 ---
 
-구성
+**구성**
 * 순차 컨테이너 (Sequence Container)
   * array
-  * vector
+  * <u>vector</u>
   * deque
   * forward_list
   * list
 * 연관 컨테이너 (Associate Container)
   * set
   * multiset
-  * map
+  * <u>map</u>
   * multimap
   * bitset
 * 비정렬 연관 컨테이너 (Unordered Associate Container)

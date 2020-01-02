@@ -27,7 +27,7 @@
 * 컨테이너 어댑터 (Container Adapter)
   * stack
   * queue
-  * priority_queue
+  * [priority_queue](./priority_queue)
 
 ---
 

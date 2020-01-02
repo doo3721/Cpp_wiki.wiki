@@ -16,9 +16,9 @@ template < typename T,
            typename Container = vector<T>
            typename Compare = less<typename Container::value_type> >
 ```
-* 기본 생성자: priority_queue < [Data Type] > [변수 이름]
-* 내부 Container 변경: priority_queue < [Data Type], [Container Type] > [변수 이름]
-* 정렬 기준 변경: priority_queue < [Data Type], [Container Type], [정렬기준] > [변수 이름]
+* 기본 생성자: **priority_queue < [Data Type] > [변수 이름]**
+* 내부 Container 변경: **priority_queue < [Data Type], [Container Type] > [변수 이름]**
+* 정렬 기준 변경: **priority_queue < [Data Type], [Container Type], [정렬기준] > [변수 이름]**
 
 ---
 

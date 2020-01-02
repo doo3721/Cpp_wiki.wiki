@@ -23,13 +23,13 @@ template < typename T,
 ---
 
 **priority_queue의 멤버함수**
-* bool <u>empty()</u> const: 객체가 비어있으면 true
-* size_type <u>size()</u> const: 원소의 갯수를 반환
-* const value_type& <u>top()</u> const: 맨 위에 있는 원소를 참조 및 반환
-* void <u>push(const value_type& val)</u>: 원소를 삽입, 내부적으로는 push_back을 이용
-* void <u>pop()</u>: 맨 위에 있는 원소를 삭제
+* bool <u>**empty()**</u> const: 객체가 비어있으면 true
+* size_type <u>**size()**</u> const: 원소의 갯수를 반환
+* const value_type& <u>**top()**</u> const: 맨 위에 있는 원소를 참조 및 반환
+* void <u>**push(const value_type& val)**</u>: 원소를 삽입, 내부적으로는 push_back을 이용
+* void <u>**pop()**</u>: 맨 위에 있는 원소를 삭제
   * 내부적으로는 pop_back 함수와 pop_heap 알고리즘을 이용하여 우선순위 큐를 유지
-* void <u>swap(priority& pq)</u>: 다른 우선순위 큐와 원소들을 교체한다
+* void <u>**swap(priority& pq)**</u>: 다른 우선순위 큐와 원소들을 교체한다
   * 비어있는 객체와 swap하면 원소를 지우는 것은 물론 메모리도 해제할 수 있다
 
 ---

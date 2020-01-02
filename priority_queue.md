@@ -3,7 +3,7 @@
 
 * 우선순위 큐를 구현한 Container
 * 내부 Container는 vector, deque 등으로 바꿀수 있다
-* "<algorithm>"의 heap 관련 함수를 사용하여 구현
+* algorithm의 heap 관련 함수를 사용하여 구현
 * 내부 Container의 default는 vector이다
 * 비교 연산자의 default는 less이다
 

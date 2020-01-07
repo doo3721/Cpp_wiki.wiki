@@ -9,6 +9,6 @@ Welcome to the Cpp_wiki wiki!
 * [Iterator](./Iterator)
 * Max Element
 * [Priority Queue](./priority_queue)
-* Sort
+* [Sort])(./sort)
 * [STL](./STL-(Standard-Template-Library))
 * Vector
